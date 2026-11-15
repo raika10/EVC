@@ -1,4 +1,4 @@
-# EVC (Escape VibeCoder)開発リポジトリ
+# EVC (Escape VibeCoder)開発リポジトリ ※現在利用停止中
 
 AI に作らせたコードを「作っただけ」で終わらせないための、コード理解度チェック Web アプリ。
 
